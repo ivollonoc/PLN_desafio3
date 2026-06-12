@@ -1,0 +1,25 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# PyCharm / IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modelos entrenados (pesados, regenerables corriendo el notebook)
+models/
+*.keras
+*.h5
+
+# Datos descargados
+data/
+
+# Sistema
+.DS_Store
+Thumbs.db
